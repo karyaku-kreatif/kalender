@@ -1,0 +1,542 @@
+{
+ "updated": "2026-11-17",
+ "kemenagStarts": {
+  "1448-05": "2026-10-12",
+  "1448-06": "2026-11-11",
+  "1448-07": "2026-12-10",
+  "1448-08": "2027-01-09",
+  "1448-09": "2027-02-08",
+  "1448-10": "2027-03-10",
+  "1448-11": "2027-04-08",
+  "1448-12": "2027-05-08",
+  "1449-01": "2027-06-06",
+  "1449-02": "2027-07-06",
+  "1449-03": "2027-08-04",
+  "1449-04": "2027-09-02",
+  "1449-05": "2027-10-02",
+  "1449-06": "2027-10-31",
+  "1449-07": "2027-11-30",
+  "1449-08": "2027-12-29"
+ },
+ "holidays": {
+  "fixed": [
+   {
+    "m": 1,
+    "d": 1,
+    "name": "Tahun Baru {y} Masehi",
+    "en": "New Year's Day {y}",
+    "t": "n"
+   },
+   {
+    "m": 2,
+    "d": 14,
+    "name": "Hari Valentine",
+    "en": "Valentine's Day",
+    "t": "i"
+   },
+   {
+    "m": 3,
+    "d": 8,
+    "name": "Hari Perempuan Internasional",
+    "en": "International Women's Day",
+    "t": "i"
+   },
+   {
+    "m": 3,
+    "d": 22,
+    "name": "Hari Air Sedunia",
+    "en": "World Water Day",
+    "t": "i"
+   },
+   {
+    "m": 4,
+    "d": 1,
+    "name": "April Mop",
+    "en": "April Fools' Day",
+    "t": "i"
+   },
+   {
+    "m": 4,
+    "d": 7,
+    "name": "Hari Kesehatan Sedunia",
+    "en": "World Health Day",
+    "t": "i"
+   },
+   {
+    "m": 4,
+    "d": 21,
+    "name": "Hari Kartini",
+    "en": "Kartini Day",
+    "t": "o"
+   },
+   {
+    "m": 4,
+    "d": 22,
+    "name": "Hari Bumi",
+    "en": "Earth Day",
+    "t": "o"
+   },
+   {
+    "m": 5,
+    "d": 1,
+    "name": "Hari Buruh Internasional",
+    "en": "International Labour Day",
+    "t": "n"
+   },
+   {
+    "m": 5,
+    "d": 2,
+    "name": "Hari Pendidikan Nasional (Hardiknas)",
+    "en": "National Education Day",
+    "t": "o"
+   },
+   {
+    "m": 5,
+    "d": 20,
+    "name": "Hari Kebangkitan Nasional",
+    "en": "National Awakening Day",
+    "t": "o"
+   },
+   {
+    "m": 6,
+    "d": 1,
+    "name": "Hari Lahir Pancasila",
+    "en": "Pancasila Day",
+    "t": "n"
+   },
+   {
+    "m": 6,
+    "d": 5,
+    "name": "Hari Lingkungan Hidup Sedunia",
+    "en": "World Environment Day",
+    "t": "o"
+   },
+   {
+    "m": 6,
+    "d": 26,
+    "name": "Hari Anti Narkoba Sedunia",
+    "en": "International Day Against Drug Abuse",
+    "t": "o"
+   },
+   {
+    "m": 7,
+    "d": 1,
+    "name": "Hari Bhayangkara (HUT POLRI)",
+    "en": "Police Day (Bhayangkara)",
+    "t": "o"
+   },
+   {
+    "m": 7,
+    "d": 23,
+    "name": "Hari Anak Nasional",
+    "en": "National Children's Day",
+    "t": "o"
+   },
+   {
+    "m": 8,
+    "d": 12,
+    "name": "Hari UMKM Nasional",
+    "en": "National MSME Day",
+    "t": "o"
+   },
+   {
+    "m": 8,
+    "d": 14,
+    "name": "Hari Pramuka",
+    "en": "Scout Day",
+    "t": "o"
+   },
+   {
+    "m": 8,
+    "d": 17,
+    "name": "HUT ke-{n} Kemerdekaan RI",
+    "en": "{n}th Indonesian Independence Day",
+    "t": "n"
+   },
+   {
+    "m": 9,
+    "d": 11,
+    "name": "Hari Radio Republik Indonesia (RRI)",
+    "en": "Indonesian Radio Day (RRI)",
+    "t": "o"
+   },
+   {
+    "m": 9,
+    "d": 17,
+    "name": "Hari Palang Merah Indonesia (PMI)",
+    "en": "Indonesian Red Cross Day",
+    "t": "o"
+   },
+   {
+    "m": 9,
+    "d": 24,
+    "name": "Hari Tani Nasional",
+    "en": "National Farmers' Day",
+    "t": "o"
+   },
+   {
+    "m": 10,
+    "d": 1,
+    "name": "Hari Kesaktian Pancasila",
+    "en": "Pancasila Sanctity Day",
+    "t": "o"
+   },
+   {
+    "m": 10,
+    "d": 2,
+    "name": "Hari Batik",
+    "en": "Batik Day",
+    "t": "o"
+   },
+   {
+    "m": 10,
+    "d": 5,
+    "name": "Hari Lahir TNI",
+    "en": "Indonesian Armed Forces Day",
+    "t": "o"
+   },
+   {
+    "m": 10,
+    "d": 22,
+    "name": "Hari Santri Nasional",
+    "en": "National Santri Day",
+    "t": "o"
+   },
+   {
+    "m": 10,
+    "d": 24,
+    "name": "Hari PBB",
+    "en": "United Nations Day",
+    "t": "i"
+   },
+   {
+    "m": 10,
+    "d": 28,
+    "name": "Hari Sumpah Pemuda",
+    "en": "Youth Pledge Day",
+    "t": "o"
+   },
+   {
+    "m": 10,
+    "d": 31,
+    "name": "Halloween",
+    "en": "Halloween",
+    "t": "i"
+   },
+   {
+    "m": 11,
+    "d": 10,
+    "name": "Hari Pahlawan",
+    "en": "Heroes' Day",
+    "t": "o"
+   },
+   {
+    "m": 11,
+    "d": 12,
+    "name": "Hari Ayah Nasional",
+    "en": "National Father's Day",
+    "t": "o"
+   },
+   {
+    "m": 11,
+    "d": 20,
+    "name": "Hari Anak Sedunia",
+    "en": "World Children's Day",
+    "t": "i"
+   },
+   {
+    "m": 11,
+    "d": 25,
+    "name": "Hari Guru",
+    "en": "Teachers' Day",
+    "t": "o"
+   },
+   {
+    "m": 12,
+    "d": 1,
+    "name": "Hari AIDS Sedunia",
+    "en": "World AIDS Day",
+    "t": "i"
+   },
+   {
+    "m": 12,
+    "d": 9,
+    "name": "Hari Anti Korupsi Sedunia",
+    "en": "International Anti-Corruption Day",
+    "t": "o"
+   },
+   {
+    "m": 12,
+    "d": 10,
+    "name": "Hari HAM Sedunia",
+    "en": "Human Rights Day",
+    "t": "i"
+   },
+   {
+    "m": 12,
+    "d": 22,
+    "name": "Hari Ibu Nasional",
+    "en": "National Mother's Day",
+    "t": "o"
+   },
+   {
+    "m": 12,
+    "d": 24,
+    "name": "Malam Natal",
+    "en": "Christmas Eve",
+    "t": "i"
+   },
+   {
+    "m": 12,
+    "d": 25,
+    "name": "Kelahiran Yesus Kristus (Hari Raya Natal)",
+    "en": "Christmas Day",
+    "t": "n"
+   },
+   {
+    "m": 12,
+    "d": 31,
+    "name": "Malam Tahun Baru",
+    "en": "New Year's Eve",
+    "t": "i"
+   },
+   {
+    "m": 1,
+    "d": 25,
+    "name": "Hari Gizi Nasional",
+    "en": "National Nutrition Day",
+    "t": "o"
+   },
+   {
+    "m": 2,
+    "d": 9,
+    "name": "Hari Pers Nasional",
+    "en": "National Press Day",
+    "t": "o"
+   },
+   {
+    "m": 3,
+    "d": 17,
+    "name": "Hari Perawat Nasional",
+    "en": "National Nurses' Day",
+    "t": "o"
+   }
+  ],
+  "years": {
+   "2026": [
+    {
+     "date": "2026-01-16",
+     "name": "Isra Mikraj Nabi Muhammad SAW 1447 Hijriah",
+     "en": "Isra and Mi'raj of the Prophet Muhammad",
+     "t": "n"
+    },
+    {
+     "date": "2026-02-17",
+     "name": "Tahun Baru Imlek 2577 Kongzili",
+     "en": "Chinese New Year 2577",
+     "t": "n"
+    },
+    {
+     "date": "2026-03-19",
+     "name": "Hari Suci Nyepi (Tahun Baru Saka 1948)",
+     "en": "Nyepi (Balinese Day of Silence)",
+     "t": "n"
+    },
+    {
+     "date": "2026-03-21",
+     "name": "Idul Fitri 1447 Hijriah",
+     "en": "Eid al-Fitr 1447 AH",
+     "t": "n"
+    },
+    {
+     "date": "2026-03-22",
+     "name": "Idul Fitri 1447 Hijriah",
+     "en": "Eid al-Fitr 1447 AH",
+     "t": "n"
+    },
+    {
+     "date": "2026-04-03",
+     "name": "Wafat Yesus Kristus",
+     "en": "Good Friday",
+     "t": "n"
+    },
+    {
+     "date": "2026-04-05",
+     "name": "Kebangkitan Yesus Kristus (Paskah)",
+     "en": "Easter",
+     "t": "n"
+    },
+    {
+     "date": "2026-05-14",
+     "name": "Kenaikan Yesus Kristus",
+     "en": "Ascension of Jesus Christ",
+     "t": "n"
+    },
+    {
+     "date": "2026-05-27",
+     "name": "Hari Raya Idul Adha 1447 Hijriah",
+     "en": "Eid al-Adha 1447 AH",
+     "t": "n"
+    },
+    {
+     "date": "2026-05-31",
+     "name": "Hari Raya Waisak 2570 BE",
+     "en": "Vesak 2570 BE",
+     "t": "n"
+    },
+    {
+     "date": "2026-06-16",
+     "name": "1 Muharram Tahun Baru Islam 1448 Hijriah",
+     "en": "Islamic New Year 1448 AH",
+     "t": "n"
+    },
+    {
+     "date": "2026-08-25",
+     "name": "Maulid Nabi Muhammad S.A.W.",
+     "en": "Mawlid (Prophet's Birthday)",
+     "t": "n"
+    }
+   ],
+   "2027": [
+    {
+     "date": "2027-01-05",
+     "name": "Isra Mikraj Nabi Muhammad SAW 1448 Hijriah",
+     "en": "Isra and Mi'raj of the Prophet Muhammad",
+     "t": "n"
+    },
+    {
+     "date": "2027-02-05",
+     "name": "Cuti Bersama Tahun Baru Imlek",
+     "en": "Collective Leave: Chinese New Year",
+     "t": "c"
+    },
+    {
+     "date": "2027-02-06",
+     "name": "Tahun Baru Imlek 2578 Kongzili",
+     "en": "Chinese New Year 2578",
+     "t": "n"
+    },
+    {
+     "date": "2027-02-08",
+     "name": "Awal Ramadhan 1448 Hijriah",
+     "en": "First day of Ramadan 1448 AH",
+     "t": "o"
+    },
+    {
+     "date": "2027-02-24",
+     "name": "Nuzulul Quran",
+     "en": "Nuzul al-Quran",
+     "t": "o"
+    },
+    {
+     "date": "2027-03-08",
+     "name": "Hari Suci Nyepi (Tahun Baru Saka 1949)",
+     "en": "Nyepi (Balinese Day of Silence)",
+     "t": "n"
+    },
+    {
+     "date": "2027-03-09",
+     "name": "Cuti Bersama Idul Fitri",
+     "en": "Collective Leave: Eid al-Fitr",
+     "t": "c"
+    },
+    {
+     "date": "2027-03-10",
+     "name": "Idul Fitri 1448 Hijriah",
+     "en": "Eid al-Fitr 1448 AH",
+     "t": "n"
+    },
+    {
+     "date": "2027-03-11",
+     "name": "Idul Fitri 1448 Hijriah",
+     "en": "Eid al-Fitr 1448 AH",
+     "t": "n"
+    },
+    {
+     "date": "2027-03-12",
+     "name": "Cuti Bersama Idul Fitri",
+     "en": "Collective Leave: Eid al-Fitr",
+     "t": "c"
+    },
+    {
+     "date": "2027-03-15",
+     "name": "Cuti Bersama Idul Fitri",
+     "en": "Collective Leave: Eid al-Fitr",
+     "t": "c"
+    },
+    {
+     "date": "2027-03-25",
+     "name": "Cuti Bersama Wafat Yesus Kristus",
+     "en": "Collective Leave: Good Friday",
+     "t": "c"
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Wafat Yesus Kristus",
+     "en": "Good Friday",
+     "t": "n"
+    },
+    {
+     "date": "2027-03-28",
+     "name": "Kebangkitan Yesus Kristus (Paskah)",
+     "en": "Easter",
+     "t": "n"
+    },
+    {
+     "date": "2027-05-06",
+     "name": "Kenaikan Yesus Kristus",
+     "en": "Ascension of Jesus Christ",
+     "t": "n"
+    },
+    {
+     "date": "2027-05-17",
+     "name": "Hari Raya Idul Adha 1448 Hijriah",
+     "en": "Eid al-Adha 1448 AH",
+     "t": "n"
+    },
+    {
+     "date": "2027-05-18",
+     "name": "Cuti Bersama Hari Raya Idul Adha",
+     "en": "Collective Leave: Eid al-Adha",
+     "t": "c"
+    },
+    {
+     "date": "2027-05-19",
+     "name": "Cuti Bersama Hari Raya Waisak",
+     "en": "Collective Leave: Vesak",
+     "t": "c"
+    },
+    {
+     "date": "2027-05-20",
+     "name": "Hari Raya Waisak 2571 BE",
+     "en": "Vesak 2571 BE",
+     "t": "n"
+    },
+    {
+     "date": "2027-06-06",
+     "name": "1 Muharram Tahun Baru Islam 1449 Hijriah",
+     "en": "Islamic New Year 1449 AH",
+     "t": "n"
+    },
+    {
+     "date": "2027-08-15",
+     "name": "Maulid Nabi Muhammad S.A.W.",
+     "en": "Mawlid (Prophet's Birthday)",
+     "t": "n"
+    },
+    {
+     "date": "2027-12-24",
+     "name": "Cuti Bersama Hari Raya Natal",
+     "en": "Collective Leave: Christmas",
+     "t": "c"
+    },
+    {
+     "date": "2027-12-26",
+     "name": "Isra Mikraj Nabi Muhammad SAW 1449 Hijriah",
+     "en": "Isra and Mi'raj of the Prophet Muhammad",
+     "t": "n"
+    }
+   ]
+  }
+ }
+}
